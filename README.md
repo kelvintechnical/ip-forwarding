@@ -1,11 +1,11 @@
 # Lab: Configure IP Forwarding — `/etc/sysctl.conf` and `sysctl -p`
 
-**Series:** linux-ops-mastery — RHCSA Firewall
-**Subjects covered:** IPv4 forwarding sysctl **`net.ipv4.ip_forward`**, runtime value under `/proc/sys/`, persistent configuration via **`/etc/sysctl.conf`** or **`/etc/sysctl.d/*.conf`**, applying with **`sysctl -p`**, interaction between forwarding and **`firewalld`** NAT labs
-**Career arcs covered:** RHCSA (EX200 — enable routing for multi-homed lab tasks), RHCE (Ansible `sysctl` module), SRE (temporary A/B tests with runtime toggles), DevOps (Kubernetes/CNI nodes — forwarding semantics), AI/MLOps (distributed training VPC routers)
-**Prerequisite:** Root shell; comfort editing config files with `vi` or `nano`; awareness that enabling forwarding has **security implications**
-**Time Estimate:** 30 to 45 minutes
-**Difficulty arc:** Task 1 read baseline · 2–3 temporary enable + traffic reasoning · 4 persist via drop-in sysctl file · 5 edge: avoid duplicate keys · 6 capstone + revert forwarding off
+- **Series:** linux-ops-mastery — RHCSA Firewall
+- **Subjects covered:** IPv4 forwarding sysctl **`net.ipv4.ip_forward`**, runtime value under `/proc/sys/`, persistent configuration via **`/etc/sysctl.conf`** or **`/etc/sysctl.d/*.conf`**, applying with **`sysctl -p`**, interaction between forwarding and **`firewalld`** NAT labs
+- **Career arcs covered:** RHCSA (EX200 — enable routing for multi-homed lab tasks), RHCE (Ansible `sysctl` module), SRE (temporary A/B tests with runtime toggles), DevOps (Kubernetes/CNI nodes — forwarding semantics), AI/MLOps (distributed training VPC routers)
+- **Prerequisite:** Root shell; comfort editing config files with `vi` or `nano`; awareness that enabling forwarding has **security implications**
+- **Time Estimate:** 30 to 45 minutes
+- **Difficulty arc:** Task 1 read baseline · 2–3 temporary enable + traffic reasoning · 4 persist via drop-in sysctl file · 5 edge: avoid duplicate keys · 6 capstone + revert forwarding off
 
 ---
 
